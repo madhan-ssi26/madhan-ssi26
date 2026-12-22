@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Madhan Raj Gopi Akila: machine learning, computer vision and robot learning">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#131c2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#8b949e" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
+    <clipPath id="type1"><rect x="60" y="150" height="40" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;489;489;0;0" keyTimes="0;0.133;0.283;0.325;1"/>
+    </rect></clipPath>
+    <clipPath id="type2"><rect x="60" y="150" height="40" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;621;621;0;0" keyTimes="0;0.333;0.467;0.617;0.658;1"/>
+    </rect></clipPath>
+    <clipPath id="type3"><rect x="60" y="150" height="40" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;568;568;0;0" keyTimes="0;0.667;0.8;0.95;0.992;1"/>
+    </rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle cx="985" cy="150" r="230" fill="url(#glow)"/>
+
+    <!-- name and typed lines -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+      <text x="60" y="78" fill="#8b949e" font-size="20" letter-spacing="3">HI, I AM</text>
+      <text x="58" y="132" fill="#f0f6fc" font-size="50" font-weight="700">Madhan Raj Gopi Akila</text>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#79c0ff">
+      <text x="60" y="178" textLength="489" lengthAdjust="spacingAndGlyphs" clip-path="url(#type1)">ML + computer vision + robot learning</text>
+      <text x="60" y="178" textLength="621" lengthAdjust="spacingAndGlyphs" clip-path="url(#type2)">M.Sc. Computer Science, University of Stuttgart</text>
+      <text x="60" y="178" textLength="568" lengthAdjust="spacingAndGlyphs" clip-path="url(#type3)">I measure where models break, then fix them</text>
+    </g>
+    <rect y="157" width="11" height="26" fill="#79c0ff" x="64">
+      <animate attributeName="x" dur="12s" repeatCount="indefinite"
+        values="64;553;553;64;64;685;685;64;64;632;632;64;64"
+        keyTimes="0;0.133;0.283;0.325;0.333;0.467;0.617;0.658;0.667;0.8;0.95;0.992;1"/>
+      <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1"/>
+    </rect>
+    <rect x="60" y="212" width="150" height="4" rx="2" fill="url(#accent)">
+      <animate attributeName="width" dur="6s" repeatCount="indefinite" values="150;420;150" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    </rect>
+    <text x="60" y="254" fill="#8b949e" font-size="17" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">foundation models  /  3D perception  /  imitation and reinforcement learning  /  LLM agents</text>
+
+    <!-- points the arm is "perceiving" -->
+    <g fill="#3fb950">
+      <circle cx="842" cy="92" r="2.5"><animate attributeName="opacity" dur="3s" repeatCount="indefinite" values="0.15;0.9;0.15"/></circle>
+      <circle cx="878" cy="64" r="2"><animate attributeName="opacity" dur="3s" begin="0.4s" repeatCount="indefinite" values="0.15;0.9;0.15"/></circle>
+      <circle cx="1108" cy="84" r="2.5"><animate attributeName="opacity" dur="3s" begin="0.9s" repeatCount="indefinite" values="0.15;0.9;0.15"/></circle>
+      <circle cx="1142" cy="132" r="2"><animate attributeName="opacity" dur="3s" begin="1.3s" repeatCount="indefinite" values="0.15;0.9;0.15"/></circle>
+      <circle cx="1076" cy="50" r="2"><animate attributeName="opacity" dur="3s" begin="1.8s" repeatCount="indefinite" values="0.15;0.9;0.15"/></circle>
+      <circle cx="824" cy="150" r="2"><animate attributeName="opacity" dur="3s" begin="2.2s" repeatCount="indefinite" values="0.15;0.9;0.15"/></circle>
+      <circle cx="1124" cy="186" r="2.5"><animate attributeName="opacity" dur="3s" begin="2.6s" repeatCount="indefinite" values="0.15;0.9;0.15"/></circle>
+    </g>
+
+    <!-- table, cube and target pad -->
+    <rect x="800" y="250" width="360" height="5" rx="2.5" fill="#30363d"/>
+    <ellipse cx="1092" cy="249" rx="30" ry="5" fill="#3fb950" fill-opacity="0.55"/>
+    <rect x="1078" y="222" width="28" height="28" rx="4" fill="#f85149">
+      <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="1;1;0.55;1;1" keyTimes="0;0.4;0.5;0.6;1"/>
+    </rect>
+
+    <!-- three-link arm; each joint swings about its own pivot -->
+    <g stroke-linecap="round" fill="none">
+      <rect x="930" y="232" width="60" height="18" rx="5" fill="#30363d" stroke="none"/>
+      <g transform="translate(960 236)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" dur="8s" repeatCount="indefinite"
+            values="-18;22;22;-18;-18" keyTimes="0;0.4;0.6;0.9;1" calcMode="spline"
+            keySplines="0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1"/>
+          <line x1="0" y1="0" x2="0" y2="-92" stroke="#c9d1d9" stroke-width="14"/>
+          <circle r="11" fill="#58a6ff" stroke="none"/>
+          <g transform="translate(0 -92)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate" dur="8s" repeatCount="indefinite"
+                values="52;84;84;52;52" keyTimes="0;0.4;0.6;0.9;1" calcMode="spline"
+                keySplines="0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1"/>
+              <line x1="0" y1="0" x2="0" y2="-84" stroke="#c9d1d9" stroke-width="12"/>
+              <circle r="10" fill="#58a6ff" stroke="none"/>
+              <g transform="translate(0 -84)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" dur="8s" repeatCount="indefinite"
+                    values="58;74;74;58;58" keyTimes="0;0.4;0.6;0.9;1" calcMode="spline"
+                    keySplines="0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1"/>
+                  <line x1="0" y1="0" x2="0" y2="-40" stroke="#c9d1d9" stroke-width="10"/>
+                  <circle r="8" fill="#58a6ff" stroke="none"/>
+                  <path d="M-13 -40H13M-13 -40V-58M13 -40V-58" stroke="#f0f6fc" stroke-width="5"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
