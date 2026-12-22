@@ -1,14 +1,14 @@
-name: snake
+name: animations
 
-# Renders the contribution graph as an animated SVG and publishes it to the `output` branch,
-# which the profile README embeds.
+# Regenerates the contribution animations (3D skyline and snake) and publishes them to the
+# `output` branch, which the profile README embeds.
 on:
   schedule:
     - cron: "17 5 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/snake.yml]
+    paths: [.github/workflows/animations.yml, tools/**]
 
 permissions:
   contents: write
@@ -18,23 +18,28 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: 3D contribution skyline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/contrib3d.py "${GITHUB_REPOSITORY_OWNER}" publish/contrib-3d.svg
+
       - uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#f9f002&color_dots=#1b0b3a,#05d9e8,#9d4edd,#ff2a6d,#f9f002
 
       - name: Publish to the output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          mkdir publish
           cp dist/*.svg publish/
           cd publish
           git init -q -b output
           git add .
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -q -m "Update contribution animation"
+              commit -q -m "Update contribution animations"
           git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

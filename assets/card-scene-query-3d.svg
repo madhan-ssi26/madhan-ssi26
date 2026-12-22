@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="SCENE-QUERY-3D: Ask where something is, get a 3D position.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12052b"/><stop offset="1" stop-color="#07020f"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05d9e8"/><stop offset="1" stop-color="#ff2a6d"/></linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.28"/></pattern>
+  <clipPath id="frame"><polygon points="28.0,2.0 1198.0,2.0 1198.0,302.0 1172.0,328.0 2.0,328.0 2.0,28.0"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="330" fill="url(#bg)"/>
+<polygon points="72.0,50.0 170.0,50.0 170.0,148.0 150.0,168.0 52.0,168.0 52.0,70.0" fill="#ff2a6d" opacity="0.55"/>
+<polygon points="66.0,44.0 164.0,44.0 164.0,142.0 144.0,162.0 46.0,162.0 46.0,64.0" fill="#05d9e8" opacity="0.55"/>
+<polygon points="60.0,38.0 158.0,38.0 158.0,136.0 138.0,156.0 40.0,156.0 40.0,58.0" fill="#07020f" stroke="#ff2a6d" stroke-width="2"/>
+<text x="99" y="118" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="62" fill="#ff2a6d" text-anchor="middle" font-weight="700" xml:space="preserve" >02</text>
+<text x="185" y="92" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="54" font-weight="800" font-style="italic" letter-spacing="4" text-anchor="start" fill="#05d9e8" opacity="0.85">SCENE-QUERY-3D<animate attributeName="x" dur="7.4s" repeatCount="indefinite" calcMode="discrete" values="185.0;185.0;177.0;193.0;181.0;185.0;185.0" keyTimes="0;0.86;0.88;0.90;0.92;0.94;1"/></text><text x="191" y="92" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="54" font-weight="800" font-style="italic" letter-spacing="4" text-anchor="start" fill="#ff2a6d" opacity="0.85">SCENE-QUERY-3D<animate attributeName="x" dur="7.4s" repeatCount="indefinite" calcMode="discrete" values="191.0;191.0;198.0;182.0;196.0;191.0;191.0" keyTimes="0;0.86;0.88;0.90;0.92;0.94;1"/></text><text x="188" y="92" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="54" font-weight="800" font-style="italic" letter-spacing="4" text-anchor="start" fill="#ffffff">SCENE-QUERY-3D</text>
+<text x="190" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" fill="#d1f7ff">Ask where something is, get a 3D position.</text>
+<text x="190" y="156" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" fill="#7f8fb5">SAM 3 + Depth Anything 3 object maps, served to LLM agents over MCP.</text>
+<polygon points="54.0,186.0 400.0,186.0 400.0,258.0 386.0,272.0 40.0,272.0 40.0,200.0" fill="#000" fill-opacity="0.38" stroke="#ff2a6d" stroke-opacity="0.55" stroke-width="1.2"/>
+<rect x="40" y="200" width="4" height="58" fill="#ff2a6d"><animate attributeName="opacity" dur="2.4s" begin="0.0s" repeatCount="indefinite" values="1;0.25;1"/></rect>
+<text x="62" y="230" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="34" font-weight="700" fill="#f9f002" filter="url(#glow)">144/144</text>
+<text x="62" y="256" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#7f8fb5" text-anchor="start" font-weight="400" xml:space="preserve" >OBJECTS WITHIN 5 CM, KNOWN POSES</text>
+<polygon points="434.0,186.0 780.0,186.0 780.0,258.0 766.0,272.0 420.0,272.0 420.0,200.0" fill="#000" fill-opacity="0.38" stroke="#ff2a6d" stroke-opacity="0.55" stroke-width="1.2"/>
+<rect x="420" y="200" width="4" height="58" fill="#ff2a6d"><animate attributeName="opacity" dur="2.4s" begin="0.5s" repeatCount="indefinite" values="1;0.25;1"/></rect>
+<text x="442" y="230" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="34" font-weight="700" fill="#f9f002" filter="url(#glow)">~1 cm</text>
+<text x="442" y="256" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#7f8fb5" text-anchor="start" font-weight="400" xml:space="preserve" >MEDIAN ERROR</text>
+<polygon points="814.0,186.0 1160.0,186.0 1160.0,258.0 1146.0,272.0 800.0,272.0 800.0,200.0" fill="#000" fill-opacity="0.38" stroke="#ff2a6d" stroke-opacity="0.55" stroke-width="1.2"/>
+<rect x="800" y="200" width="4" height="58" fill="#ff2a6d"><animate attributeName="opacity" dur="2.4s" begin="1.0s" repeatCount="indefinite" values="1;0.25;1"/></rect>
+<text x="822" y="230" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="34" font-weight="700" fill="#f9f002" filter="url(#glow)">24</text>
+<text x="822" y="256" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#7f8fb5" text-anchor="start" font-weight="400" xml:space="preserve" >SCENES WITH GROUND TRUTH</text>
+<rect x="40" y="288" width="64" height="26" rx="3" fill="none" stroke="#7f8fb5" stroke-opacity="0.7"/>
+<text x="72.0" y="306" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d1f7ff" text-anchor="middle" font-weight="400" xml:space="preserve" >SAM 3</text>
+<rect x="114.0" y="288" width="156" height="26" rx="3" fill="none" stroke="#7f8fb5" stroke-opacity="0.7"/>
+<text x="192.2" y="306" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d1f7ff" text-anchor="middle" font-weight="400" xml:space="preserve" >DEPTH ANYTHING 3</text>
+<rect x="280.4" y="288" width="47" height="26" rx="3" fill="none" stroke="#7f8fb5" stroke-opacity="0.7"/>
+<text x="304.0" y="306" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d1f7ff" text-anchor="middle" font-weight="400" xml:space="preserve" >MCP</text>
+<rect x="337.59999999999997" y="288" width="98" height="26" rx="3" fill="none" stroke="#7f8fb5" stroke-opacity="0.7"/>
+<text x="386.4" y="306" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d1f7ff" text-anchor="middle" font-weight="400" xml:space="preserve" >3D VISION</text>
+<text x="1160" y="307" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#ff2a6d" text-anchor="end" font-weight="700" xml:space="preserve" filter="url(#glow)">OPEN REPOSITORY &gt;&gt;</text><rect x="-200" y="0" width="160" height="330" fill="#ff2a6d" opacity="0.06"><animate attributeName="x" dur="5.5s" begin="1.6s" repeatCount="indefinite" values="-200;1240"/></rect>
+<rect width="1200" height="330" fill="url(#scan)"/>
+</g>
+<polygon points="28.0,2.0 1198.0,2.0 1198.0,302.0 1172.0,328.0 2.0,328.0 2.0,28.0" fill="none" stroke="url(#neon)" stroke-width="2.5" stroke-dasharray="340 60" stroke-linejoin="round">
+  <animate attributeName="stroke-dashoffset" from="0" to="-400" dur="6s" repeatCount="indefinite"/>
+</polygon>
+</svg>

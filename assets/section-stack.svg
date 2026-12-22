@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 86" width="1200" height="86" role="img" aria-label="LOADED MODULES">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12052b"/><stop offset="1" stop-color="#07020f"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05d9e8"/><stop offset="1" stop-color="#ff2a6d"/></linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.28"/></pattern>
+  <clipPath id="frame"><polygon points="28.0,2.0 1198.0,2.0 1198.0,58.0 1172.0,84.0 2.0,84.0 2.0,28.0"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="86" fill="url(#bg)"/>
+<text x="40" y="55" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" fill="#f9f002" text-anchor="start" font-weight="700" xml:space="preserve" >02</text><text x="105" y="56" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" font-style="italic" letter-spacing="5" text-anchor="start" fill="#05d9e8" opacity="0.85">LOADED MODULES<animate attributeName="x" dur="7s" repeatCount="indefinite" calcMode="discrete" values="105.0;105.0;97.0;113.0;101.0;105.0;105.0" keyTimes="0;0.86;0.88;0.90;0.92;0.94;1"/></text><text x="111" y="56" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" font-style="italic" letter-spacing="5" text-anchor="start" fill="#ff2a6d" opacity="0.85">LOADED MODULES<animate attributeName="x" dur="7s" repeatCount="indefinite" calcMode="discrete" values="111.0;111.0;118.0;102.0;116.0;111.0;111.0" keyTimes="0;0.86;0.88;0.90;0.92;0.94;1"/></text><text x="108" y="56" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" font-style="italic" letter-spacing="5" text-anchor="start" fill="#ffffff">LOADED MODULES</text><text x="1160" y="54" font-family="ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#7f8fb5" text-anchor="end" font-weight="400" xml:space="preserve" >TOOLS I USE</text><rect x="40" y="70" width="120" height="3" fill="url(#neon)"><animate attributeName="width" dur="5s" repeatCount="indefinite" values="120;1120;120" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" keyTimes="0;0.5;1"/></rect>
+<rect width="1200" height="86" fill="url(#scan)"/>
+</g>
+<polygon points="28.0,2.0 1198.0,2.0 1198.0,58.0 1172.0,84.0 2.0,84.0 2.0,28.0" fill="none" stroke="url(#neon)" stroke-width="2.5" stroke-dasharray="340 60" stroke-linejoin="round">
+  <animate attributeName="stroke-dashoffset" from="0" to="-400" dur="6s" repeatCount="indefinite"/>
+</polygon>
+</svg>
